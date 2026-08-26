@@ -1,0 +1,60 @@
+-- =============================================================================
+-- Insert sample session telemetry (~50 rows)
+-- For use with S3 Tables (Module 2) — Workshop Edition
+-- =============================================================================
+-- Uses real agent slugs from the agents roster
+-- =============================================================================
+
+INSERT INTO agents.agent_events
+VALUES
+    (TIMESTAMP '2026-08-25 09:00:01', 'agentSpawn', 'coordinator-agent', 'auto', 'workshop-host', NULL, NULL, 'session-a1b2c3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 09:00:15', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'code-mapper', 'session-a1b2c3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 09:01:42', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'ci-agent', 'session-a1b2c3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 09:03:11', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'research-agent', 'session-a1b2c3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 09:05:30', 'stop', 'coordinator-agent', 'auto', 'workshop-host', NULL, NULL, 'session-a1b2c3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 10:15:00', 'agentSpawn', 'web-product-owner', 'auto', 'workshop-host', NULL, NULL, 'session-d4e5f6', '/home/user/code/websites/website-project'),
+    (TIMESTAMP '2026-08-25 10:15:22', 'delegate', 'web-product-owner', 'auto', 'workshop-host', 'web-product-owner', 'css-repair', 'session-d4e5f6', '/home/user/code/websites/website-project'),
+    (TIMESTAMP '2026-08-25 10:17:45', 'delegate', 'web-product-owner', 'auto', 'workshop-host', 'web-product-owner', 'ci-agent', 'session-d4e5f6', '/home/user/code/websites/website-project'),
+    (TIMESTAMP '2026-08-25 10:20:01', 'stop', 'web-product-owner', 'auto', 'workshop-host', NULL, NULL, 'session-d4e5f6', '/home/user/code/websites/website-project'),
+    (TIMESTAMP '2026-08-25 11:00:00', 'agentSpawn', 'ext-product-owner', 'auto', 'workshop-host', NULL, NULL, 'session-g7h8i9', '/home/user/code/projects/extension-project'),
+    (TIMESTAMP '2026-08-25 11:00:30', 'delegate', 'ext-product-owner', 'auto', 'workshop-host', 'ext-product-owner', 'extension-coder', 'session-g7h8i9', '/home/user/code/projects/extension-project'),
+    (TIMESTAMP '2026-08-25 11:02:15', 'delegate', 'ext-product-owner', 'auto', 'workshop-host', 'ext-product-owner', 'test-runner', 'session-g7h8i9', '/home/user/code/projects/extension-project'),
+    (TIMESTAMP '2026-08-25 11:04:00', 'delegate', 'ext-product-owner', 'auto', 'workshop-host', 'ext-product-owner', 'style-checker', 'session-g7h8i9', '/home/user/code/projects/extension-project'),
+    (TIMESTAMP '2026-08-25 11:05:30', 'stop', 'ext-product-owner', 'auto', 'workshop-host', NULL, NULL, 'session-g7h8i9', '/home/user/code/projects/extension-project'),
+    (TIMESTAMP '2026-08-25 13:30:00', 'agentSpawn', 'cli-coordinator', 'auto', 'workshop-host', NULL, NULL, 'session-j0k1l2', '/home/user/code/workshop/cli-tools'),
+    (TIMESTAMP '2026-08-25 13:30:18', 'delegate', 'cli-coordinator', 'auto', 'workshop-host', 'cli-coordinator', 'config-builder', 'session-j0k1l2', '/home/user/code/workshop/cli-tools'),
+    (TIMESTAMP '2026-08-25 13:31:45', 'delegate', 'cli-coordinator', 'auto', 'workshop-host', 'cli-coordinator', 'qa-reviewer', 'session-j0k1l2', '/home/user/code/workshop/cli-tools'),
+    (TIMESTAMP '2026-08-25 13:33:02', 'delegate', 'cli-coordinator', 'auto', 'workshop-host', 'cli-coordinator', 'security-reviewer', 'session-j0k1l2', '/home/user/code/workshop/cli-tools'),
+    (TIMESTAMP '2026-08-25 13:35:00', 'delegate', 'cli-coordinator', 'auto', 'workshop-host', 'cli-coordinator', 'ci-deploy', 'session-j0k1l2', '/home/user/code/workshop/cli-tools'),
+    (TIMESTAMP '2026-08-25 13:38:00', 'stop', 'cli-coordinator', 'auto', 'workshop-host', NULL, NULL, 'session-j0k1l2', '/home/user/code/workshop/cli-tools'),
+    (TIMESTAMP '2026-08-25 14:00:00', 'agentSpawn', 'infra-agent', 'auto', 'workshop-host', NULL, NULL, 'session-m3n4o5', '/home/user/code/projects/workshop-video'),
+    (TIMESTAMP '2026-08-25 14:02:30', 'stop', 'infra-agent', 'auto', 'workshop-host', NULL, NULL, 'session-m3n4o5', '/home/user/code/projects/workshop-video'),
+    (TIMESTAMP '2026-08-25 15:00:00', 'agentSpawn', 'mcp-developer', 'auto', 'workshop-host', NULL, NULL, 'session-p6q7r8', '/home/user/code/workshop/mcp-servers'),
+    (TIMESTAMP '2026-08-25 15:00:45', 'delegate', 'mcp-developer', 'auto', 'workshop-host', 'mcp-developer', 'rust-coder', 'session-p6q7r8', '/home/user/code/workshop/mcp-servers'),
+    (TIMESTAMP '2026-08-25 15:05:00', 'stop', 'mcp-developer', 'auto', 'workshop-host', NULL, NULL, 'session-p6q7r8', '/home/user/code/workshop/mcp-servers'),
+    (TIMESTAMP '2026-08-25 16:00:00', 'agentSpawn', 'content-author', 'auto', 'workshop-host', NULL, NULL, 'session-s9t0u1', '/home/user/code/websites/blog-project'),
+    (TIMESTAMP '2026-08-25 16:01:00', 'delegate', 'content-author', 'auto', 'workshop-host', 'content-author', 'style-checker', 'session-s9t0u1', '/home/user/code/websites/blog-project'),
+    (TIMESTAMP '2026-08-25 16:03:00', 'delegate', 'content-author', 'auto', 'workshop-host', 'content-author', 'ci-agent', 'session-s9t0u1', '/home/user/code/websites/blog-project'),
+    (TIMESTAMP '2026-08-25 16:05:00', 'stop', 'content-author', 'auto', 'workshop-host', NULL, NULL, 'session-s9t0u1', '/home/user/code/websites/blog-project'),
+    (TIMESTAMP '2026-08-25 17:30:00', 'agentSpawn', 'observability-agent', 'auto', 'workshop-host', NULL, NULL, 'session-v2w3x4', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 17:30:15', 'delegate', 'observability-agent', 'auto', 'workshop-host', 'observability-agent', 'trace-analyzer', 'session-v2w3x4', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 17:32:00', 'stop', 'observability-agent', 'auto', 'workshop-host', NULL, NULL, 'session-v2w3x4', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 18:00:00', 'agentSpawn', 'coordinator-agent', 'auto', 'workshop-host', NULL, NULL, 'session-y5z6a7', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 18:00:30', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'vector-ops', 'session-y5z6a7', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 18:01:45', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'auditor', 'session-y5z6a7', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 18:03:00', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'ci-agent', 'session-y5z6a7', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 18:05:00', 'stop', 'coordinator-agent', 'auto', 'workshop-host', NULL, NULL, 'session-y5z6a7', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 19:00:00', 'agentSpawn', 'inference-agent', 'auto', 'workshop-host', NULL, NULL, 'session-b8c9d0', '/home/user/code/workshop/mcp-servers'),
+    (TIMESTAMP '2026-08-25 19:00:20', 'delegate', 'inference-agent', 'auto', 'workshop-host', 'inference-agent', 'fallback-agent', 'session-b8c9d0', '/home/user/code/workshop/mcp-servers'),
+    (TIMESTAMP '2026-08-25 19:02:00', 'stop', 'inference-agent', 'auto', 'workshop-host', NULL, NULL, 'session-b8c9d0', '/home/user/code/workshop/mcp-servers'),
+    (TIMESTAMP '2026-08-25 20:00:00', 'agentSpawn', 'coordinator-agent', 'auto', 'workshop-host', NULL, NULL, 'session-e1f2g3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 20:00:10', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'python-coder', 'session-e1f2g3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 20:01:30', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'code-mapper', 'session-e1f2g3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 20:03:00', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'browser-verifier', 'session-e1f2g3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 20:04:30', 'delegate', 'coordinator-agent', 'auto', 'workshop-host', 'coordinator-agent', 'video-analyst', 'session-e1f2g3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 20:06:00', 'stop', 'coordinator-agent', 'auto', 'workshop-host', NULL, NULL, 'session-e1f2g3', '/home/user/.ai-ml'),
+    (TIMESTAMP '2026-08-25 21:00:00', 'agentSpawn', 'host-admin', 'auto', 'workshop-host', NULL, NULL, 'session-h4i5j6', '/home/user'),
+    (TIMESTAMP '2026-08-25 21:01:00', 'stop', 'host-admin', 'auto', 'workshop-host', NULL, NULL, 'session-h4i5j6', '/home/user'),
+    (TIMESTAMP '2026-08-25 22:00:00', 'agentSpawn', 'identity-agent', 'auto', 'workshop-host', NULL, NULL, 'session-k7l8m9', '/home/user/code/workshop/core-project'),
+    (TIMESTAMP '2026-08-25 22:02:00', 'stop', 'identity-agent', 'auto', 'workshop-host', NULL, NULL, 'session-k7l8m9', '/home/user/code/workshop/core-project')
+;

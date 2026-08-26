@@ -1,0 +1,27 @@
+{
+  "Rules": [
+    {
+      "ID": "TransitionUploadsToIA",
+      "Status": "Enabled",
+      "Filter": {
+        "Prefix": "uploads/"
+      },
+      "Transitions": [
+        {
+          "Days": 30,
+          "StorageClass": "STANDARD_IA"
+        }
+      ]
+    },
+    {
+      "ID": "ExpireTempFiles",
+      "Status": "Enabled",
+      "Filter": {
+        "Prefix": "tmp/"
+      },
+      "Expiration": {
+        "Days": 7
+      }
+    }
+  ]
+}

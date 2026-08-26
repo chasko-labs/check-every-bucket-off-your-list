@@ -1,0 +1,4 @@
+__MACOSX/
+*.zip
+/tmp/
+embeddings-*.json

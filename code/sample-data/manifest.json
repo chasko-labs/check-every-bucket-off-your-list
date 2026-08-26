@@ -1,0 +1,92 @@
+[
+  {
+    "image_id": "img-001",
+    "filename": "medialens-001.png",
+    "description": "Golden sunset over a mountain lake with reflections",
+    "tags": ["nature", "sunset", "lake", "mountains"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3200
+  },
+  {
+    "image_id": "img-002",
+    "filename": "medialens-002.png",
+    "description": "Dense forest canopy viewed from the forest floor looking up",
+    "tags": ["nature", "forest", "trees", "canopy"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3100
+  },
+  {
+    "image_id": "img-003",
+    "filename": "medialens-003.png",
+    "description": "Ocean waves crashing against a rocky shoreline at dawn",
+    "tags": ["nature", "ocean", "waves", "coast"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3150
+  },
+  {
+    "image_id": "img-004",
+    "filename": "medialens-004.png",
+    "description": "Rows of lavender stretching to the horizon at twilight",
+    "tags": ["nature", "flowers", "lavender", "twilight"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3050
+  },
+  {
+    "image_id": "img-005",
+    "filename": "medialens-005.png",
+    "description": "City skyline silhouette against a warm orange dusk sky",
+    "tags": ["urban", "skyline", "city", "dusk"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 2950
+  },
+  {
+    "image_id": "img-006",
+    "filename": "medialens-006.png",
+    "description": "Colorful tropical reef with fish swimming through coral",
+    "tags": ["underwater", "reef", "tropical", "marine"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3300
+  },
+  {
+    "image_id": "img-007",
+    "filename": "medialens-007.png",
+    "description": "Abstract geometric pattern with bold red angular shapes",
+    "tags": ["abstract", "geometric", "red", "pattern"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 2800
+  },
+  {
+    "image_id": "img-008",
+    "filename": "medialens-008.png",
+    "description": "Mountain peaks emerging from a blanket of morning mist",
+    "tags": ["nature", "mountains", "mist", "morning"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3000
+  },
+  {
+    "image_id": "img-009",
+    "filename": "medialens-009.png",
+    "description": "Field of bright sunflowers stretching to the horizon under blue sky",
+    "tags": ["nature", "flowers", "sunflowers", "summer"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3100
+  },
+  {
+    "image_id": "img-010",
+    "filename": "medialens-010.png",
+    "description": "Northern lights dancing across a dark star-filled sky",
+    "tags": ["nature", "aurora", "night", "stars"],
+    "dimensions": {"width": 64, "height": 48},
+    "format": "png",
+    "size_bytes": 3250
+  }
+]
