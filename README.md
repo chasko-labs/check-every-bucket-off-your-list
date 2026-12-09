@@ -1,5 +1,7 @@
 # Check Every Bucket Off Your List — Multi-Account Edition
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 Four S3 bucket types. Three AWS accounts. Real-world patterns.
 
 A customized walkthrough of the AWS "Check Every Bucket Off Your List" workshop, adapted for a multi-account environment with production-grade patterns including:
@@ -34,12 +36,12 @@ Then follow the instructions in order:
 
 ## Module status by bucket type
 
-| Bucket Type | Module | Status |
-|---|---|---|
-| General Purpose | Module 1 | review — standard patterns + S3 Files (new) |
-| Table (S3 Tables) | Module 2 | new — Iceberg tables for structured analytics |
-| Vector (S3 Vectors) | Module 3 | review — production implementation comparison |
-| Directory (Express One Zone) | Bonus | new — low-latency hot-tier pattern |
+| Bucket Type                  | Module   | Status                                        |
+| ---------------------------- | -------- | --------------------------------------------- |
+| General Purpose              | Module 1 | review — standard patterns + S3 Files (new)   |
+| Table (S3 Tables)            | Module 2 | new — Iceberg tables for structured analytics |
+| Vector (S3 Vectors)          | Module 3 | review — production implementation comparison |
+| Directory (Express One Zone) | Bonus    | new — low-latency hot-tier pattern            |
 
 ## Original workshop
 
